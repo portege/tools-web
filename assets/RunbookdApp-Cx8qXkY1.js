@@ -1,4 +1,4 @@
-import{i as e,n as t,t as n}from"./jsx-runtime-DyZJNswf.js";import{c as r,u as i}from"./index-DxjcX8T0.js";var a=e(t(),1),o=[`ALL`,`Incident Response`,`Database`,`Deployment`,`Maintenance`],s=[{id:`rb-k8s-pod-eviction`,title:`High CPU / Memory Pod Eviction & OOMKilled Recovery`,category:`Incident Response`,severity:`SEV-1`,tags:[`kubernetes`,`oomkilled`,`memory-pressure`,`pods`],content:`# High CPU / Memory Pod Eviction & OOMKilled Recovery
+import{i as e,n as t,t as n}from"./jsx-runtime-DyZJNswf.js";import{c as r,u as i}from"./index-DJPzkpVy.js";var a=e(t(),1),o=[`ALL`,`Incident Response`,`Database`,`Deployment`,`Maintenance`],s=[{id:`rb-k8s-pod-eviction`,title:`High CPU / Memory Pod Eviction & OOMKilled Recovery`,category:`Incident Response`,severity:`SEV-1`,tags:[`kubernetes`,`oomkilled`,`memory-pressure`,`pods`],content:`# High CPU / Memory Pod Eviction & OOMKilled Recovery
 
 > **⚠️ WARNING:** Evicting stateful pods without verifying PodDisruptionBudgets (PDBs) can cause quorum loss. Always check cluster capacity before cordoning nodes.
 
