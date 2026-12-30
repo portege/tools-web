@@ -1,4 +1,4 @@
-import{a as e,n as t,t as n}from"./jsx-runtime-Wy9s6hX0.js";import{t as r}from"./circle-exclamation-point-ClawfcUc.js";import{n as i,r as a,t as o}from"./wand-sparkles-8jj3YHjs.js";import{t as s}from"./chart-column-HFsnCLDd.js";import{E as c,J as l,K as u,V as d,W as f,Y as p,q as m}from"./index-DIMGo_WH.js";import{t as ee}from"./download-BRsF9N4w.js";import{t as te}from"./sparkles-CQxlGWHq.js";import{t as ne}from"./trash-CFx6BrYV.js";import{t as re}from"./upload-7TWEfXGF.js";var h=e(t(),1),g=n(),_={dynamic:`# Dynamic & Python-like values supported!
+import{a as e,n as t,t as n}from"./jsx-runtime-Wy9s6hX0.js";import{t as r}from"./circle-exclamation-point-ClawfcUc.js";import{n as i,r as a,t as o}from"./wand-sparkles-8jj3YHjs.js";import{t as s}from"./chart-column-HFsnCLDd.js";import{E as c,J as l,K as u,V as d,W as f,Y as p,q as m}from"./index-OjJi-czG.js";import{t as ee}from"./download-BRsF9N4w.js";import{t as te}from"./sparkles-CQxlGWHq.js";import{t as ne}from"./trash-CFx6BrYV.js";import{t as re}from"./upload-7TWEfXGF.js";var h=e(t(),1),g=n(),_={dynamic:`# Dynamic & Python-like values supported!
 active: True
 verified: False
 deletedAt: None
